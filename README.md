@@ -28,6 +28,21 @@ npm run build
 npm run preview
 ```
 
+## Testes
+
+```bash
+npm test            # roda todos os testes uma vez
+npm run test:watch  # roda de novo a cada alteração
+```
+
+Testes de componente com **Vitest** e **Testing Library**, rodando a cada envio ao GitHub (GitHub Actions), seguidos do build de produção:
+
+- **Grade curricular:** troca de período, uma disciplina aberta por vez, texto padrão para disciplinas sem resumo e versão compacta.
+- **Pessoas:** cada filtro mostra só a sua equipe, "Todos" restaura a lista e os links externos abrem em nova aba com `rel="noreferrer"`.
+- **Navegação:** todo item do menu leva a uma página real com um único `h1`, endereço inexistente cai na página 404, o item atual fica marcado e o menu do celular abre, fecha e se fecha ao navegar.
+
+Os testes encontraram um problema de acessibilidade: os filtros de Pessoas estavam marcados como abas (`tablist`), mas os botões não diziam qual estava selecionado, então leitores de tela não tinham como saber. Os botões agora usam `role="tab"` e `aria-selected`.
+
 ## Observações
 
 - Este projeto é uma recriação profissional baseada em informações públicas indexadas do curso e do SIGAA.

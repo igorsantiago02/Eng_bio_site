@@ -36,6 +36,8 @@ export function PeoplePage() {
               type="button"
               className={filter === option ? 'filter-chip filter-chip-active' : 'filter-chip'}
               onClick={() => setFilter(option)}
+              role="tab"
+              aria-selected={filter === option}
             >
               {option}
             </button>
