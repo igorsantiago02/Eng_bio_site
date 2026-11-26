@@ -1,5 +1,7 @@
 # Engenharia Biomédica UFRN — Redesign Profissional
 
+[![Testes](https://github.com/igorsantiago02/Eng_bio_site/actions/workflows/testes.yml/badge.svg)](https://github.com/igorsantiago02/Eng_bio_site/actions/workflows/testes.yml)
+
 Proposta de recriação institucional do site de Engenharia Biomédica da UFRN, desenvolvida em React + Vite + TypeScript.
 
 ## O que foi corrigido
